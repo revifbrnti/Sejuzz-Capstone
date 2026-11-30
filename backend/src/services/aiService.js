@@ -29,7 +29,7 @@ const chatDenganAI = async (message) => {
     return response.data;
   } catch (error) {
     console.error("AI Chat Error:", error.message);
-    throw new Error("AI_CHATBOT_DOWN");
+    throw error;
   }
 };
 
@@ -63,7 +63,7 @@ const tanyaFAQ = async (message) => {
     return response.data;
   } catch (error) {
     console.error("AI FAQ Error:", error.message);
-    throw new Error("AI_FAQ_DOWN");
+    throw error;
   }
 };
 
@@ -73,14 +73,14 @@ const analisisSentimen = async (teks) => {
       `${process.env.AI_SERVICE_URL}/sentimen`,
       { teks },
       {
-        timeout: 30000,
+        timeout: 10000,
         headers: { "X-API-Key": process.env.AI_API_KEY },
       },
     );
     return response.data;
   } catch (error) {
     console.error("AI Sentimen Error:", error.message);
-    throw new Error("AI_SENTIMEN_DOWN");
+    throw error;
   }
 };
 
@@ -97,7 +97,7 @@ const analisisSentimenBatch = async (daftarTeks) => {
     return response.data;
   } catch (error) {
     console.error("AI Sentimen Batch Error:", error.message);
-    throw new Error("AI_SENTIMEN_DOWN");
+    throw error;
   }
 };
 

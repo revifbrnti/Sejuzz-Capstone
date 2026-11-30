@@ -56,6 +56,7 @@ const calculateEstimation = async (req, res, next) => {
         fleshWeight: Number((netFleshGram / 1000).toFixed(2)),
         estimatedCups: aiResponse.jumlah_cup,
         remainingFleshGram: aiResponse.sisa_buah_gram || 0,
+        rentang: aiResponse.rentang || null,
       };
     } catch (aiError) {
       console.warn("AI gagal, pakai fallback lokal.");
@@ -74,6 +75,7 @@ const calculateEstimation = async (req, res, next) => {
         fleshWeight: Number((netFleshGram / 1000).toFixed(2)),
         estimatedCups: estimasiManualCups,
         remainingFleshGram: Number(sisaManual.toFixed(2)),
+        rentang: null,
       };
       aiInsight =
         "AI sedang sibuk, hasil dihitung dengan rumus standar (termasuk kehilangan produksi).";

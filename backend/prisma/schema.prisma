@@ -70,6 +70,7 @@ model UlasanPelanggan {
   sentimen   String   // "positif", "negatif", atau "perlu dicek"
   skor       Float
   yakin      Boolean
+  peringatan String?
   created_at DateTime @default(now())
 
   @@map("ulasan_pelanggan")

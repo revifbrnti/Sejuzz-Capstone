@@ -31,12 +31,22 @@ const handleSentimen = async (req, res, next) => {
         sentimen: result.sentimen,
         skor: result.skor,
         yakin: result.yakin,
+        peringatan: result.peringatan || null,
       },
     });
 
     res.status(200).json({ status: "success", data: savedUlasan });
   } catch (error) {
-    if (error.message === "AI_SENTIMEN_DOWN") {
+    if (error.response) {
+      const statusCode = error.response.status;
+      const errorMessage =
+        error.response.data?.error?.message || "Input tidak valid.";
+      return res.status(statusCode).json({ error: errorMessage });
+    } else if (
+      error.code === "ECONNABORTED" ||
+      error.message.includes("timeout") ||
+      error.message.includes("Network Error")
+    ) {
       return res
         .status(503)
         .json({ error: "Layanan Analisis Sentimen sedang sibuk." });
@@ -62,7 +72,15 @@ const handleSentimenBatch = async (req, res, next) => {
     const result = await analisisSentimenBatch(daftar_teks);
     res.status(200).json({ status: "success", data: result });
   } catch (error) {
-    if (error.message === "AI_SENTIMEN_DOWN") {
+    if (error.response) {
+      return res
+        .status(error.response.status)
+        .json({ error: error.response.data?.error?.message });
+    } else if (
+      error.code === "ECONNABORTED" ||
+      error.message.includes("timeout") ||
+      error.message.includes("Network Error")
+    ) {
       return res
         .status(503)
         .json({ error: "Layanan Analisis Sentimen sedang sibuk." });
