@@ -49,6 +49,8 @@ const calculateEstimation = async (req, res, next) => {
       const explainResponse = await mintaPenjelasanAI(payloadKeAI);
       if (explainResponse && explainResponse.explanation) {
         aiInsight = explainResponse.explanation;
+      } else {
+        aiInsight = "AI sedang sibuk, penjelasan tidak tersedia.";
       }
 
       hasilHitung = {

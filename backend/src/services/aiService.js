@@ -39,7 +39,7 @@ const mintaPenjelasanAI = async (payload) => {
       `${process.env.AI_SERVICE_URL}/ai/explain`,
       payload,
       {
-        timeout: 60000,
+        timeout: 5000,
         headers: { "X-API-Key": process.env.AI_API_KEY },
       },
     );
