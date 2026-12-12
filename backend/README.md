@@ -58,7 +58,7 @@ Backend API untuk aplikasi **Sejuzz** (Sistem Estimasi Hasil Produksi Jus Berdas
 | Riwayat Gen AI tersimpan di DB | ✅ | Tabel `riwayat_perhitungan` dan `riwayat_chat` otomatis terisi. |
 | Validasi Joi | ✅ | Middleware `validate.js` dengan schema Joi. |
 | Menangani kegagalan AI/DS | ✅ | Fallback lokal (`helperService.js`) jika AI mati. |
-| Mockup sebelum pengembangan | ✅ | Dilakukan oleh tim Frontend. |
+| Mockup sebelum pengembangan | ✅ |  **[Figma Prototype - Sejuzz](https://www.figma.com/proto/HrtjOyJtRzDJcYRtZ27fCF/Mockup-Sejuzz?node-id=0-1&t=zui0l8I9kI8aqMmv-1)**. |
 | Antarmuka responsif | ✅ | Dilakukan oleh tim Frontend. |
 | Git & GitHub | ✅ | Repository: `revifbrnti/Sejuzz-Capstone` |
 | Kontrak API disepakati | ✅ | File `API_CONTRACT.md` disepakati dengan Tim AI & DS. |
