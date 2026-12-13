@@ -4,7 +4,7 @@ Backend API untuk aplikasi **Sejuzz** (Sistem Estimasi Hasil Produksi Jus Berdas
 
 ## 🌐 Link Aplikasi (Production)
 
-- **Base URL API:** `https://sejuzz-capstone-production.up.railway.app/api/v1`
+- **Base URL API:** `https://sejuzz-capstone.onrender.com/api/v1/fruits`
 - **Frontend (Aplikasi Web):** [https://sejuzz-frontend.vercel.app](https://sejuzz-frontend.vercel.app)
 
 ---
@@ -39,42 +39,42 @@ Backend API untuk aplikasi **Sejuzz** (Sistem Estimasi Hasil Produksi Jus Berdas
 
 ### C. Pemenuhan Checklist Asah 2026 (Main Quest)
 
-| Checklist | Status | Bukti / Implementasi |
-| :--- | :---: | :--- |
-| Masalah UMKM jelas & spesifik | ✅ | Estimasi cup jus untuk Owner/Karyawan Sejuzz. |
-| Minimal 2 fitur utama | ✅ | Kalkulator & Pengaturan Takaran (plus 10 fitur tambahan). |
-| Hasil sesuai input | ✅ | Rumus normal, target, dan kombinasi sudah teruji akurat. |
-| Tanda sukses/gagal/proses | ✅ | Response HTTP 200, 400, 401, 404, 422, 503 yang jelas. |
-| Mudah digunakan | ✅ | UI/UX dirancang oleh tim Frontend. |
-| Akses publik via browser/HP | ✅ | Frontend di Vercel, Backend di Railway. |
-| FE & BE terpisah (Decoupled) | ✅ | Frontend (React) dan Backend (Express) terpisah. |
-| FE pakai module bundler | ✅ | Vite (di sisi Frontend). |
-| BE pakai Express + URL konvensi | ✅ | Menggunakan `/api/v1/...` di semua endpoint. |
-| Antarmuka pakai CSS Framework | ✅ | Tailwind CSS (di sisi Frontend). |
-| Networking pakai Axios | ✅ | Backend menggunakan Axios untuk memanggil API Tim AI. |
-| Data tersimpan persisten | ✅ | PostgreSQL via Prisma. |
-| Layanan Gen AI diakses via Backend | ✅ | Frontend memanggil Express, Express memanggil FastAPI. |
-| Hasil DS tampil di fitur relevan | ✅ | Data takaran digunakan di Kalkulator. Halaman **Riwayat** dan **Takaran** di Frontend menampilkan data ini secara visual. |
-| Riwayat Gen AI tersimpan di DB | ✅ | Tabel `riwayat_perhitungan` dan `riwayat_chat` otomatis terisi. |
-| Validasi Joi | ✅ | Middleware `validate.js` dengan schema Joi. |
-| Menangani kegagalan AI/DS | ✅ | Fallback lokal (`helperService.js`) jika AI mati. |
-| Mockup sebelum pengembangan | ✅ | Dilakukan oleh tim Frontend. |
-| Antarmuka responsif | ✅ | Dilakukan oleh tim Frontend. |
-| Git & GitHub | ✅ | Repository: `revifbrnti/Sejuzz-Capstone` |
-| Kontrak API disepakati | ✅ | File `API_CONTRACT.md` disepakati dengan Tim AI & DS. |
-| Deploy ke layanan gratis | ✅ | Neon (DB), Railway (Backend), Vercel (Frontend). |
+| Checklist                          | Status | Bukti / Implementasi                                                                                                               |
+| :--------------------------------- | :----: | :--------------------------------------------------------------------------------------------------------------------------------- |
+| Masalah UMKM jelas & spesifik      |   ✅   | Estimasi cup jus untuk Owner/Karyawan Sejuzz.                                                                                      |
+| Minimal 2 fitur utama              |   ✅   | Kalkulator & Pengaturan Takaran (plus 10 fitur tambahan).                                                                          |
+| Hasil sesuai input                 |   ✅   | Rumus normal, target, dan kombinasi sudah teruji akurat.                                                                           |
+| Tanda sukses/gagal/proses          |   ✅   | Response HTTP 200, 400, 401, 404, 422, 503 yang jelas.                                                                             |
+| Mudah digunakan                    |   ✅   | UI/UX dirancang oleh tim Frontend.                                                                                                 |
+| Akses publik via browser/HP        |   ✅   | Frontend di Vercel, Backend di Railway.                                                                                            |
+| FE & BE terpisah (Decoupled)       |   ✅   | Frontend (React) dan Backend (Express) terpisah.                                                                                   |
+| FE pakai module bundler            |   ✅   | Vite (di sisi Frontend).                                                                                                           |
+| BE pakai Express + URL konvensi    |   ✅   | Menggunakan `/api/v1/...` di semua endpoint.                                                                                       |
+| Antarmuka pakai CSS Framework      |   ✅   | Tailwind CSS (di sisi Frontend).                                                                                                   |
+| Networking pakai Axios             |   ✅   | Backend menggunakan Axios untuk memanggil API Tim AI.                                                                              |
+| Data tersimpan persisten           |   ✅   | PostgreSQL via Prisma.                                                                                                             |
+| Layanan Gen AI diakses via Backend |   ✅   | Frontend memanggil Express, Express memanggil FastAPI.                                                                             |
+| Hasil DS tampil di fitur relevan   |   ✅   | Data takaran digunakan di Kalkulator. Halaman **Riwayat** dan **Takaran** di Frontend menampilkan data ini secara visual.          |
+| Riwayat Gen AI tersimpan di DB     |   ✅   | Tabel `riwayat_perhitungan` dan `riwayat_chat` otomatis terisi.                                                                    |
+| Validasi Joi                       |   ✅   | Middleware `validate.js` dengan schema Joi.                                                                                        |
+| Menangani kegagalan AI/DS          |   ✅   | Fallback lokal (`helperService.js`) jika AI mati.                                                                                  |
+| Mockup sebelum pengembangan        |   ✅   | **[Figma Prototype - Sejuzz](https://www.figma.com/proto/HrtjOyJtRzDJcYRtZ27fCF/Mockup-Sejuzz?node-id=0-1&t=zui0l8I9kI8aqMmv-1)**. |
+| Antarmuka responsif                |   ✅   | Dilakukan oleh tim Frontend.                                                                                                       |
+| Git & GitHub                       |   ✅   | Repository: `revifbrnti/Sejuzz-Capstone`                                                                                           |
+| Kontrak API disepakati             |   ✅   | File `API_CONTRACT.md` disepakati dengan Tim AI & DS.                                                                              |
+| Deploy ke layanan gratis           |   ✅   | Neon (DB), Railway (Backend), Vercel (Frontend).                                                                                   |
 
 ---
 
 ## 🔄 Section 2: Perbedaan & Penyesuaian dari Project Plan
 
-Selama proses pengembangan, ada beberapa penyesuaian yang dilakukan dari *Project Plan* awal. Hal ini dilakukan untuk mengakomodasi kebutuhan *real-time* dari UMKM, Tim AI, dan Tim DS, tanpa mengurangi kualitas MVP.
+Selama proses pengembangan, ada beberapa penyesuaian yang dilakukan dari _Project Plan_ awal. Hal ini dilakukan untuk mengakomodasi kebutuhan _real-time_ dari UMKM, Tim AI, dan Tim DS, tanpa mengurangi kualitas MVP.
 
 ### A. Penambahan Fitur (Di Luar MVP Awal)
 
 - **Project Plan Awal:** Hanya mencakup Kalkulator Estimasi Cup dan Pengaturan Takaran.
 - **Realita:** Kami menambahkan **Target Cup**, **Kombinasi Buah**, **Analisis Sentimen**, **FAQ (RAG)**, **Rentang Estimasi**, dan **Kehilangan Produksi**.
-- **Alasan:** Tim AI dan DS mengembangkan fitur tambahan ini selama proses berjalan. Kami mengintegrasikannya karena memberi nilai tambah besar bagi UMKM (dan memenuhi *Side Quest* Asah 2026).
+- **Alasan:** Tim AI dan DS mengembangkan fitur tambahan ini selama proses berjalan. Kami mengintegrasikannya karena memberi nilai tambah besar bagi UMKM (dan memenuhi _Side Quest_ Asah 2026).
 
 ### B. Perubahan Alur Integrasi AI
 
@@ -84,9 +84,9 @@ Selama proses pengembangan, ada beberapa penyesuaian yang dilakukan dari *Projec
 
 ### C. Perubahan pada "Model AI"
 
-- **Project Plan Awal:** *"Model AI: Tidak diperlukan, perhitungan memakai rumus dan data takaran."*
-- **Realita:** Kami menggunakan **Gen AI (Gemini)** untuk fitur *Insight*, *Chatbot*, *Sentimen*, dan *FAQ*.
-- **Alasan:** Ini adalah inisiatif Tim AI untuk menambahkan nilai tambah (sesuai *Side Quest*). Perhitungan inti tetap menggunakan rumus (tidak memakai ML), sehingga tidak melanggar batasan awal.
+- **Project Plan Awal:** _"Model AI: Tidak diperlukan, perhitungan memakai rumus dan data takaran."_
+- **Realita:** Kami menggunakan **Gen AI (Gemini)** untuk fitur _Insight_, _Chatbot_, _Sentimen_, dan _FAQ_.
+- **Alasan:** Ini adalah inisiatif Tim AI untuk menambahkan nilai tambah (sesuai _Side Quest_). Perhitungan inti tetap menggunakan rumus (tidak memakai ML), sehingga tidak melanggar batasan awal.
 
 ### D. Penyesuaian Database
 
@@ -146,22 +146,22 @@ Selama proses pengembangan, ada beberapa penyesuaian yang dilakukan dari *Projec
 
 Semua endpoint diawali dengan `/api/v1`. Beberapa endpoint membutuhkan header `Authorization: Bearer <token>`.
 
-| Kategori | Method | Endpoint | Deskripsi |
-| :--- | :--- | :--- | :--- |
-| Auth | POST | `/login` | Login Owner (mendapatkan Token JWT) |
-| Fruits | GET | `/fruits` | Mengambil semua data buah & takaran |
-| Fruits | PUT | `/fruits/:id` | Mengubah takaran (khusus Owner, butuh Token) |
-| Kalkulasi | POST | `/calculate` | Hitung estimasi cup (normal) |
-| Kalkulasi | POST | `/calculate-target` | Hitung berat buah dari target cup |
-| Kalkulasi | POST | `/calculate-combination` | Hitung kombinasi 2 jenis buah |
-| Gen AI | POST | `/chat` | Chatbot AI Sejuzz |
-| Gen AI | POST | `/sentimen` | Analisis sentimen ulasan pelanggan |
-| Gen AI | POST | `/sentimen/batch` | Analisis sentimen banyak ulasan |
-| Gen AI | POST | `/ai/faq` | Tanya jawab panduan aplikasi (RAG) |
-| Riwayat | GET | `/history` | Riwayat perhitungan (untuk FE & DS) |
-| Riwayat | GET | `/chat/history` | Riwayat percakapan Chatbot |
-| Riwayat | PATCH | `/history/:id` | Input `cup_nyata` untuk evaluasi akurasi |
-| Riwayat | GET | `/accuracy` | Data ringkasan akurasi estimasi |
+| Kategori  | Method | Endpoint                 | Deskripsi                                    |
+| :-------- | :----- | :----------------------- | :------------------------------------------- |
+| Auth      | POST   | `/login`                 | Login Owner (mendapatkan Token JWT)          |
+| Fruits    | GET    | `/fruits`                | Mengambil semua data buah & takaran          |
+| Fruits    | PUT    | `/fruits/:id`            | Mengubah takaran (khusus Owner, butuh Token) |
+| Kalkulasi | POST   | `/calculate`             | Hitung estimasi cup (normal)                 |
+| Kalkulasi | POST   | `/calculate-target`      | Hitung berat buah dari target cup            |
+| Kalkulasi | POST   | `/calculate-combination` | Hitung kombinasi 2 jenis buah                |
+| Gen AI    | POST   | `/chat`                  | Chatbot AI Sejuzz                            |
+| Gen AI    | POST   | `/sentimen`              | Analisis sentimen ulasan pelanggan           |
+| Gen AI    | POST   | `/sentimen/batch`        | Analisis sentimen banyak ulasan              |
+| Gen AI    | POST   | `/ai/faq`                | Tanya jawab panduan aplikasi (RAG)           |
+| Riwayat   | GET    | `/history`               | Riwayat perhitungan (untuk FE & DS)          |
+| Riwayat   | GET    | `/chat/history`          | Riwayat percakapan Chatbot                   |
+| Riwayat   | PATCH  | `/history/:id`           | Input `cup_nyata` untuk evaluasi akurasi     |
+| Riwayat   | GET    | `/accuracy`              | Data ringkasan akurasi estimasi              |
 
 ---
 
